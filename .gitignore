@@ -1,0 +1,11 @@
+/.venv/
+/artifacts/
+/data/
+/ivy2/
+/logs/
+/app/task1/.env
+/.env
+/app/task1/.env_dev
+/app/task2/silver/
+/app/task2/gold/
+/app/task2/bronze/
